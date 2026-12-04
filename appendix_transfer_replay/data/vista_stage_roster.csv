@@ -1,0 +1,8 @@
+stage,qualifying_alerts
+web_brute_force,0
+web_xss,0
+web_sql_injection,0
+vista_early_infiltration,8363
+mac_infiltration,0
+vista_late_infiltration,2
+vista_late_scan,1

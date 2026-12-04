@@ -17,5 +17,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
+      - run: python reproduce_appendix.py
       - run: python -m pip install -r requirements-reproduction.txt
       - run: python run_reproduction.py --output-dir reproduced --include-training

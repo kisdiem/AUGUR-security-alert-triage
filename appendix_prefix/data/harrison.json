@@ -1,0 +1,42 @@
+{
+  "prior_same_host": 9283,
+  "prior_other_sessions": 9232,
+  "recent_same_session": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "queues": [
+    {
+      "seed": 42,
+      "context": 0,
+      "one_hour": 1,
+      "day": 1,
+      "full": 1,
+      "empty_on_addition": 0
+    },
+    {
+      "seed": 1337,
+      "context": 1,
+      "one_hour": 1,
+      "day": 1,
+      "full": 1,
+      "empty_on_addition": null
+    },
+    {
+      "seed": 31415,
+      "context": 0,
+      "one_hour": 1,
+      "day": 1,
+      "full": 1,
+      "empty_on_addition": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "counts": {"alerts": 48792, "sessions": 3287, "positives": 26, "alert_arrays": 77, "sensor_seed_arm_cells": 105, "checked_peaks_and_decisions": 49305},
+  "results": {
+    "cats": {
+      "session_ap_percent_by_environment": {"ait": 31.74, "dedale": 53.30, "socbed": 90.48, "apt29": 95.83},
+      "macro_session_ap_percent": 67.84, "mean_positive_sessions_reviewed": 12, "mean_alerts_spent": 1871
+    },
+    "tree5": {
+      "session_ap_percent_by_environment": {"ait": 49.57, "dedale": 38.67, "socbed": 83.25, "apt29": 85.00},
+      "macro_session_ap_percent": 64.12, "mean_positive_sessions_reviewed": 12, "mean_alerts_spent": 1872
+    },
+    "tree17": {
+      "session_ap_percent_by_environment": {"ait": 72.69, "dedale": 42.87, "socbed": 68.49, "apt29": 100},
+      "macro_session_ap_percent": 71.01, "mean_positive_sessions_reviewed": 12.4, "mean_alerts_spent": 1872
+    }
+  }
+}

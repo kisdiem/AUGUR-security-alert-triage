@@ -1,0 +1,33 @@
+{
+  "transfer": {
+    "models": ["risk_only", "host", "host_rule", "host_rule_pair"],
+    "positive_sessions": {"AIT-ADS": 9, "DEDALE": 5, "SOCBED": 8, "APT29S2": 4},
+    "mean_admitted": {
+      "AIT-ADS": [4, 4.2, 7.2, 7],
+      "DEDALE": [2, 1, 2, 2.4],
+      "SOCBED": [4, 1, 1, 1],
+      "APT29S2": [2, 2, 2, 2]
+    },
+    "total_mean_admitted": [12, 8.2, 12.2, 12.4]
+  },
+  "vista": {
+    "scorers": ["current", "host", "full"],
+    "scheduled_stages": 7,
+    "observable_stages": ["vista_early_infiltration", "vista_late_infiltration", "vista_late_scan"],
+    "reviews_per_scorer": {"current": 20, "host": 20, "full": 20},
+    "first_review_shift_by_stage": {
+      "current": {"vista_early_infiltration": 2, "vista_late_infiltration": 2, "vista_late_scan": 2},
+      "host": {"vista_early_infiltration": 2, "vista_late_infiltration": 2, "vista_late_scan": 2},
+      "full": {"vista_early_infiltration": 2, "vista_late_infiltration": 2, "vista_late_scan": 2}
+    },
+    "host_full_common_sessions": 19,
+    "host_only_flow_status": ["all_benign"],
+    "full_only_flow_status": ["all_benign"],
+    "positive_session_ranks": [
+      {"alerts": 23766, "stages": ["vista_early_infiltration"], "ranks": [2, 1, 1]},
+      {"alerts": 1, "stages": ["vista_early_infiltration"], "ranks": [27, 26, 28]},
+      {"alerts": 2, "stages": ["vista_late_infiltration"], "ranks": [9, 3, 3]},
+      {"alerts": 1, "stages": ["vista_late_scan"], "ranks": [1, 2, 2]}
+    ]
+  }
+}

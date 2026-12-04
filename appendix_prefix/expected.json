@@ -1,0 +1,30 @@
+{
+  "harrison": {
+    "prior_host": 9283, "prior_other_sessions": 9232,
+    "recent_in_current": 10, "recent_events": 10, "hits": [1, 3, 3, 3], "removed_by_zeroing": 2
+  },
+  "single_alerts": {
+    "sessions": 3399, "positives": 14, "mixed_groups": 12, "mixed_negatives": 122,
+    "positive_appearances": 140,
+    "ordering_percent": {"current": 57.45, "host_reference": 82.42, "augur": 82.34},
+    "improved_declined_tied": [9, 2, 1],
+    "retrospective_hits": {"current": 17, "host_reference": 44, "augur": 52},
+    "prior_within_36h_positive_negative": [10, 113]
+  },
+  "wilson": {
+    "wilson_000376": {
+      "positive": 1, "query_label_length": 49, "filename_marker": 1,
+      "frozen_current_host": [0, 10], "prior_signature_seconds": 1851, "max_first_age_hours": 29.76,
+      "differing_channels_24h_36h": [8, 0], "normalized_hits_12h_24h_full": [0, 1, 4],
+      "original_hits": [0, 0, 0, 0, 0]
+    },
+    "wilson_000382": {
+      "positive": 1, "query_label_length": 49, "filename_marker": 1,
+      "frozen_current_host": [0, 10], "prior_signature_seconds": 799, "max_first_age_hours": 30.06,
+      "differing_channels_24h_36h": [8, 0], "normalized_hits_12h_24h_full": [2, 1, 4],
+      "original_hits": [0, 0, 0, 0, 0]
+    },
+    "wilson_000038": {"positive": 0, "query_label_length": 49, "filename_marker": 1, "frozen_current_host": [0, 0]},
+    "wilson_000363": {"positive": 0, "query_label_length": 49, "filename_marker": 1, "frozen_current_host": [0, 0]}
+  }
+}

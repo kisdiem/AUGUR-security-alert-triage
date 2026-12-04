@@ -1,0 +1,5 @@
+session,alerts,stages,current_rank,host_rank,full_rank
+s05,1,vista_early_infiltration,27,26,28
+s03,23766,vista_early_infiltration,2,1,1
+s21,2,vista_late_infiltration,9,3,3
+s14,1,vista_late_scan,1,2,2

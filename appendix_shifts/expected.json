@@ -1,0 +1,12 @@
+{
+  "cases": 16,
+  "affordable_on_first_evidence": 14,
+  "delayed": {
+    "harrison/B": {"cheapest_records": 440, "allowance": 428, "waiting_shifts": 1},
+    "santos/B": {"cheapest_records": 462, "allowance": 407, "waiting_shifts": 1}
+  },
+  "first_feasible_matches": {
+    "611": {"current": 80, "host_reference": 80, "augur": 80},
+    "422": {"current": 160, "host_reference": 160, "augur": 160}
+  }
+}

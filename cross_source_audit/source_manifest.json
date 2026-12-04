@@ -1,0 +1,172 @@
+{
+  "upstream": "https://github.com/962012d09b/cats",
+  "commit": "628cf48a6f569cafc463f47d512bc626d0ac366a",
+  "streams": [
+    {
+      "stream": "ait_wazuh",
+      "source": "ait",
+      "file": "datasets/ait_wazuh.zip",
+      "sha256": "43385c87481fb13a92ed276e623d0f65fd1951f9fe0ed209e6201e81109ee62e",
+      "observed": 23116,
+      "known": 23116
+    },
+    {
+      "stream": "ait_suricata",
+      "source": "ait",
+      "file": "datasets/ait_suricata.zip",
+      "sha256": "5f48c675ac1cfc27eafe808496a4c27e8d4f1c07fb8ce7f9e7c6ca3207af224c",
+      "observed": 9186,
+      "known": 9186
+    },
+    {
+      "stream": "dedale_sigma",
+      "source": "dedale",
+      "file": "datasets/dedale_sigma.zip",
+      "sha256": "e153267cc801b9d338f627d32ec50d8b5c1472a146fc9c9d2222dc768292f178",
+      "observed": 1819,
+      "known": 1819
+    },
+    {
+      "stream": "socbed_sigma",
+      "source": "socbed",
+      "file": "datasets/socbed_sigma.zip",
+      "sha256": "0dc5af4fdec8e67bafd21f205a57ce3c691256f706d2a22be704ab484b1d78cf",
+      "observed": 172,
+      "known": 172
+    },
+    {
+      "stream": "socbed_suricata",
+      "source": "socbed",
+      "file": "datasets/socbed_suricata.zip",
+      "sha256": "699073fcef697c3941ffe2186937ebe3c8114337316ba346ac6296ae70f40fbf",
+      "observed": 170,
+      "known": 170
+    },
+    {
+      "stream": "apt29_userbehavior_sigma",
+      "source": "apt29",
+      "file": "datasets/apt29_userbehavior_sigma.zip",
+      "sha256": "f53930eacb24c731a8d73719e3915a7f2b00320322b6be79acdb484b88f70720",
+      "observed": 13876,
+      "known": 13861
+    },
+    {
+      "stream": "apt29_userbehavior_suricata",
+      "source": "apt29",
+      "file": "datasets/apt29_userbehavior_suricata.zip",
+      "sha256": "0169ceee8589d71ce2d923697ece70e7130eb1264e96fd8f1a4f0748ff211dbc",
+      "observed": 453,
+      "known": 453
+    }
+  ],
+  "folds": {
+    "ait": {
+      "train_streams": [
+        "dedale_sigma",
+        "socbed_sigma",
+        "socbed_suricata",
+        "apt29_userbehavior_sigma",
+        "apt29_userbehavior_suricata"
+      ],
+      "test_streams": [
+        "ait_wazuh",
+        "ait_suricata"
+      ],
+      "windows_seconds": [
+        null,
+        86400,
+        86400,
+        86400,
+        3600
+      ],
+      "cats_weights": [
+        0.28,
+        0.18,
+        0.45999999999999996,
+        0.02,
+        0.06000000000000001
+      ]
+    },
+    "apt29": {
+      "train_streams": [
+        "ait_wazuh",
+        "ait_suricata",
+        "dedale_sigma",
+        "socbed_sigma",
+        "socbed_suricata"
+      ],
+      "test_streams": [
+        "apt29_userbehavior_sigma",
+        "apt29_userbehavior_suricata"
+      ],
+      "windows_seconds": [
+        null,
+        86400,
+        86400,
+        86400,
+        86400
+      ],
+      "cats_weights": [
+        0.5,
+        0.1,
+        0.32,
+        0.02,
+        0.06000000000000001
+      ]
+    },
+    "dedale": {
+      "train_streams": [
+        "ait_wazuh",
+        "ait_suricata",
+        "socbed_sigma",
+        "socbed_suricata",
+        "apt29_userbehavior_sigma",
+        "apt29_userbehavior_suricata"
+      ],
+      "test_streams": [
+        "dedale_sigma"
+      ],
+      "windows_seconds": [
+        null,
+        86400,
+        86400,
+        86400,
+        86400
+      ],
+      "cats_weights": [
+        0.36666666666666664,
+        0.09999999999999999,
+        0.45,
+        0.03333333333333333,
+        0.05000000000000001
+      ]
+    },
+    "socbed": {
+      "train_streams": [
+        "ait_wazuh",
+        "ait_suricata",
+        "dedale_sigma",
+        "apt29_userbehavior_sigma",
+        "apt29_userbehavior_suricata"
+      ],
+      "test_streams": [
+        "socbed_sigma",
+        "socbed_suricata"
+      ],
+      "windows_seconds": [
+        null,
+        86400,
+        86400,
+        86400,
+        86400
+      ],
+      "cats_weights": [
+        0.45999999999999996,
+        0.18,
+        0.3,
+        0.04,
+        0.02
+      ]
+    }
+  }
+}
